@@ -14,7 +14,7 @@ Raw_Data → Power Query → Clean_Data → Pivot_Tables → Dashboard
 - What-If Analysis and Data Analysis ToolPak
 
 ## Dashboard preview
-![Dashboard](Rajeswari_Excel_Assignment.png)
+![Dashboard](dashboard.png)
 
 ## Key findings
 - Finding 1: (write one insight from your dashboard)
